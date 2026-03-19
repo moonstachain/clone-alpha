@@ -1,0 +1,9 @@
+{
+  "clone_id": "clone-alpha",
+  "init_version": "V18",
+  "skills_version": "v2.3",
+  "onboarding_status": "in_progress",
+  "onboarding_completed_at": null,
+  "upgrade_history": [],
+  "skill_adoption": {}
+}

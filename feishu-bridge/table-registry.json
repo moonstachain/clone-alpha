@@ -1,0 +1,20 @@
+{
+  "clone_id": "clone-alpha",
+  "tenant_id": "tenant-alpha-001",
+  "feishu_base": {
+    "app_token": "PENDING",
+    "tables": {
+      "governance_main": "PENDING",
+      "task_tracking": "PENDING",
+      "evolution_log": "PENDING",
+      "scorecard": "PENDING"
+    }
+  },
+  "mother_shared_tables": {
+    "skill_registry": {
+      "app_token": "PVDgbdWYFaDLBiss0hlcM5WRnQc",
+      "table_id": "tbl7g2E33tHswDeE",
+      "access": "read_only"
+    }
+  }
+}

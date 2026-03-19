@@ -1,0 +1,18 @@
+workflow_id: WF-001
+title: Feishu Batch Seed
+status: placeholder_local_seed
+source_of_truth: TS-V2-PHASE1 spec
+origin_note: Mother workflow template was not present in the current workspace, so this local placeholder preserves the intended contract.
+mode: mirror_prep_only
+inputs:
+  - local canonical artifacts
+  - feishu-bridge/base-schema.json
+outputs:
+  - feishu-bridge/table-registry.json
+  - runs/*/phase1-partial-result.json
+verification:
+  - schema manifest exists locally
+  - table registry keeps external IDs as PENDING until real Base creation
+human_boundary:
+  - real Feishu Base creation
+  - authenticated table writes

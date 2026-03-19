@@ -1,0 +1,16 @@
+workflow_id: WF-004
+title: Run Archive Closeout
+status: placeholder_local_seed
+source_of_truth: TS-V2-PHASE1 spec
+origin_note: Local placeholder created because the mother WF template was unavailable.
+mode: local_archive
+inputs:
+  - task execution evidence
+outputs:
+  - runs/YYYY-MM-DD/CTS-001/execution-report.json
+  - runs/YYYY-MM-DD/CTS-001/closure.md
+verification:
+  - archive directory exists
+  - closure bundle points to concrete artifacts
+human_boundary:
+  - none for local archive generation

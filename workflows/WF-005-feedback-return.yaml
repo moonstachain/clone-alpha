@@ -1,0 +1,18 @@
+workflow_id: WF-005
+title: Feedback Return
+status: placeholder_local_seed
+source_of_truth: TS-V2-PHASE1 spec
+origin_note: Local placeholder created because the mother WF template was unavailable.
+mode: local_prepare_external_delivery
+inputs:
+  - closure bundle
+  - evolution candidate
+outputs:
+  - feedback/evolution-candidates/EC-001.json
+  - feedback/github-issue-draft.md
+verification:
+  - feedback package exists locally
+  - external delivery blockers are named explicitly
+human_boundary:
+  - GitHub issue creation
+  - mother confirmation

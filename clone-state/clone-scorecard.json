@@ -1,0 +1,20 @@
+{
+  "clone_id": "clone-alpha",
+  "period": "2026-03-19",
+  "dimensions": {
+    "D1_strategy_alignment": 2,
+    "D2_execution_quality": 2,
+    "D3_closure_rate": 2,
+    "D4_workflow_reuse": 2,
+    "D5_feedback_quality": 2,
+    "D6_autonomy_level": 2,
+    "D7_drift_frequency": 2,
+    "D8_skill_utilization": 2,
+    "D9_human_boundary_respect": 2,
+    "D10_evolution_contribution": 2
+  },
+  "total": 20,
+  "trend": "new",
+  "top_pain_points": [],
+  "skill_usage": {}
+}

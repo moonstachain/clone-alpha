@@ -1,0 +1,26 @@
+{
+  "canonical_first": true,
+  "sync_to_feishu": [
+    {
+      "source": "governance-dashboard.md",
+      "target_table": "governance_main",
+      "frequency": "on_change",
+      "direction": "local_to_feishu"
+    },
+    {
+      "source": "clone-state/clone-scorecard.json",
+      "target_table": "scorecard",
+      "frequency": "daily_23:00",
+      "direction": "local_to_feishu"
+    }
+  ],
+  "sync_from_feishu": [
+    {
+      "source_table": "task_tracking",
+      "target": "strategy/current/active-threads.md",
+      "frequency": "every_6h",
+      "direction": "feishu_to_local",
+      "note": "唯一允许飞书→本地的场景"
+    }
+  ]
+}

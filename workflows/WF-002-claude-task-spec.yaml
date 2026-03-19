@@ -1,0 +1,17 @@
+workflow_id: WF-002
+title: Claude Task Spec Review
+status: placeholder_local_seed
+source_of_truth: TS-V2-PHASE1 spec
+origin_note: Local placeholder created because the mother WF template was unavailable.
+mode: simulated_in_current_session
+inputs:
+  - CLONE-INIT.md
+  - task brief
+outputs:
+  - CTS-001-spec.md
+  - runs/*/claude-sim-verification.json
+verification:
+  - spec declares done condition
+  - spec includes final-step standard
+human_boundary:
+  - human approval before cross-system execution

@@ -1,0 +1,67 @@
+{
+  "base_name": "Alpha工作站 · 治理台账",
+  "generated_at": "2026-03-19T12:20:00+08:00",
+  "status": "local_prepare_only",
+  "tables": [
+    {
+      "name": "clone_governance_main",
+      "primary_field": "record_id",
+      "fields": [
+        {"name": "record_id", "type": "text"},
+        {"name": "category", "type": "single_select", "options": ["task", "milestone", "metric", "note"]},
+        {"name": "title", "type": "text"},
+        {"name": "status", "type": "single_select", "options": ["active", "completed", "blocked", "deferred"]},
+        {"name": "created_at", "type": "datetime"},
+        {"name": "closed_at", "type": "datetime"},
+        {"name": "evidence_path", "type": "text"},
+        {"name": "notes", "type": "text"}
+      ]
+    },
+    {
+      "name": "clone_task_tracking",
+      "primary_field": "task_id",
+      "fields": [
+        {"name": "task_id", "type": "text"},
+        {"name": "title", "type": "text"},
+        {"name": "workflow_id", "type": "text"},
+        {"name": "status", "type": "single_select", "options": ["draft", "approved", "in_progress", "completed", "failed"]},
+        {"name": "assigned_to", "type": "single_select", "options": ["claude", "codex", "human"]},
+        {"name": "created_at", "type": "datetime"},
+        {"name": "completed_at", "type": "datetime"},
+        {"name": "evidence", "type": "text"}
+      ]
+    },
+    {
+      "name": "clone_evolution_log",
+      "primary_field": "entry_id",
+      "fields": [
+        {"name": "entry_id", "type": "text"},
+        {"name": "date", "type": "datetime"},
+        {"name": "type", "type": "single_select", "options": ["retro", "milestone", "discovery", "error"]},
+        {"name": "summary", "type": "text"},
+        {"name": "maturity_change", "type": "text"},
+        {"name": "evidence_path", "type": "text"}
+      ]
+    },
+    {
+      "name": "clone_scorecard",
+      "primary_field": "period",
+      "fields": [
+        {"name": "period", "type": "text"},
+        {"name": "D1", "type": "number"},
+        {"name": "D2", "type": "number"},
+        {"name": "D3", "type": "number"},
+        {"name": "D4", "type": "number"},
+        {"name": "D5", "type": "number"},
+        {"name": "D6", "type": "number"},
+        {"name": "D7", "type": "number"},
+        {"name": "D8", "type": "number"},
+        {"name": "D9", "type": "number"},
+        {"name": "D10", "type": "number"},
+        {"name": "total", "type": "number"},
+        {"name": "trend", "type": "single_select", "options": ["improving", "stable", "declining", "new"]},
+        {"name": "pain_points", "type": "text"}
+      ]
+    }
+  ]
+}
