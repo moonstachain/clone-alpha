@@ -1,0 +1,26 @@
+{
+  "task_id": "CTS-001",
+  "title": "Clone 自我介绍页",
+  "status": "completed_local_only",
+  "workflow_ids": [
+    "WF-003",
+    "WF-001"
+  ],
+  "created_at": "2026-03-19T12:28:00+08:00",
+  "completed_at": "2026-03-19T12:28:00+08:00",
+  "artifacts": [
+    "README.md",
+    "runs/2026-03-19/CTS-001/closure.md",
+    "runs/2026-03-19/CTS-001/feishu-task-tracking.payload.json"
+  ],
+  "verification": {
+    "artifact_check": "passed",
+    "goal_check": "passed",
+    "note": "README and local archive match the clone identity and blocker boundaries."
+  },
+  "external_blockers": [
+    "Feishu clone_task_tracking write was prepared locally but not applied.",
+    "Real Claude review remains pending outside this session."
+  ],
+  "repo_commit_reference": "Recorded separately after the task commit."
+}

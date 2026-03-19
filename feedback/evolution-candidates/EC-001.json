@@ -1,0 +1,8 @@
+{
+  "candidate_id": "EC-001",
+  "title": "Clone 首次任务闭环成功",
+  "type": "milestone",
+  "evidence": "runs/2026-03-19/CTS-001/closure.md",
+  "suggestion": "clone-seed 流程可固化为 WF-006",
+  "status": "local_ready_external_pending"
+}

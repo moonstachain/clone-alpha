@@ -7,9 +7,17 @@
   "status": "initializing",
   "created_at": "2026-03-19T15:00:00Z",
   "repo": "github.com/moonstachain/clone-alpha",
+  "local_repo_path": "/Users/hay2045/Documents/codex-ai-gua-jia-01/clone-alpha",
   "feishu_base": "PENDING",
   "init_version": "V18",
   "skills_version": "v2.3",
   "governance_maturity": 20,
-  "last_heartbeat": null
+  "last_heartbeat": null,
+  "phase1_local_status": "local_bootstrap_complete_external_pending",
+  "pending_external_steps": [
+    "create_github_repo",
+    "create_feishu_base",
+    "run_real_claude_review",
+    "submit_feedback_issue"
+  ]
 }

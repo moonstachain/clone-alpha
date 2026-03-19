@@ -3,12 +3,15 @@
   "tenant_id": "tenant-alpha-001",
   "feishu_base": {
     "app_token": "PENDING",
+    "status": "blocked_external_creation",
     "tables": {
       "governance_main": "PENDING",
       "task_tracking": "PENDING",
       "evolution_log": "PENDING",
       "scorecard": "PENDING"
-    }
+    },
+    "base_schema_path": "feishu-bridge/base-schema.json",
+    "blocker_reason": "Phase 1 prepared the 4-table schema locally but did not create the real Feishu Base in this session."
   },
   "mother_shared_tables": {
     "skill_registry": {

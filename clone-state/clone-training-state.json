@@ -4,6 +4,19 @@
   "skills_version": "v2.3",
   "onboarding_status": "in_progress",
   "onboarding_completed_at": null,
+  "phase1_local_status": "local_bootstrap_complete_external_pending",
+  "last_local_validation_at": "2026-03-19T12:28:00+08:00",
+  "assigned_skill_chain": [
+    "ai-da-guan-jia",
+    "jiyao-youyao-haiyao",
+    "feishu-bitable-bridge"
+  ],
+  "current_focus": "TS-V2-PHASE1 local-first bootstrap and CTS-001 closure",
+  "open_blockers": [
+    "GitHub repo not created yet.",
+    "Feishu Base and 4 tables not created yet.",
+    "Real Claude cross-session review not executed yet."
+  ],
   "upgrade_history": [],
   "skill_adoption": {}
 }
